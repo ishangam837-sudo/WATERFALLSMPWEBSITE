@@ -1,10 +1,10 @@
 {
   "serverName": "WATERFALLSMP",
-  "serverIp": "vm-4.mcservers.in:25596",
-  "bedrockPort": 19132,
+  "serverIp": "free1.gtnodes.host",
+  "bedrockPort": 25478,
   "bedrockPlayersCanJoin": false, 
   "discordLink": "https://discord.gg/S763GafZPR",
   "logoPath": "file_0000000030a88211a041ca690f5b4ed5.png",
-  "defaultColour": "blue,red",
+  "defaultColour": "black",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
