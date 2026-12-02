@@ -2,7 +2,7 @@
   "serverName": "WATERFALLSMP",
   "serverIp": "free1.gtnodes.host",
   "bedrockPort": 25478,
-  "bedrockPlayersCanJoin": false, 
+  "bedrockPlayersCanJoin": true, 
   "discordLink": "https://discord.gg/S763GafZPR",
   "logoPath": "file_0000000030a88211a041ca690f5b4ed5.png",
   "defaultColour": "black",
